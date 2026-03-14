@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class flight_booking extends Model
+{
+        protected $table = 'flight_booking';
+    protected $fillable = ['passenger_name', 'flight_id', 'created_at'];
+    
+}
